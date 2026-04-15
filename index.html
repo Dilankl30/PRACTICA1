@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Blackstone Bistro | Pizza-on-Demand</title>
+  </head>
+  <body>
+    <h1>Blackstone Bistro | Pizza-on-Demand</h1>
+
+    <p>
+      Our 12" wood-fired pizzas are available for delivery. Build your custom
+      pizza and we'll deliver it within an hour.
+    </p>
+
+    <form action="https://blackgoosebistro.com/pizza.html" method="post">
+      <fieldset>
+        <legend>Your Information</legend>
+
+        <p>
+          <label for="fullname">Name:</label>
+          <input type="text" name="fullname" id="fullname" />
+        </p>
+
+        <p>
+          <label for="address">Address:</label>
+          <input type="text" name="address" id="address" />
+        </p>
+
+        <p>
+          <label for="telephone">Telephone Number:</label>
+          <input type="text" name="telephone" id="telephone" />
+        </p>
+
+        <p>
+          <label for="email">Email:</label>
+          <input type="text" name="email" id="email" />
+        </p>
+
+        <p>
+          <label for="instructions">Delivery instructions:</label><br />
+          <textarea
+            name="instructions"
+            id="instructions"
+            rows="4"
+            cols="40"
+            placeholder="No more than 400 characters long"
+          ></textarea>
+        </p>
+      </fieldset>
+
+      <h2>Design your dream pizza:</h2>
+
+      <fieldset>
+        <legend>Pizza specs</legend>
+
+        <fieldset>
+          <legend>Crust (Choose one)</legend>
+
+          <p>
+            <input
+              type="radio"
+              name="crust"
+              id="classic-white"
+              value="Classic white"
+            />
+            <label for="classic-white">Classic white</label><br />
+
+            <input
+              type="radio"
+              name="crust"
+              id="multigrain"
+              value="Multigrain"
+            />
+            <label for="multigrain">Multigrain</label><br />
+
+            <input
+              type="radio"
+              name="crust"
+              id="cheese-stuffed"
+              value="Cheese-stuffed crust"
+            />
+            <label for="cheese-stuffed">Cheese-stuffed crust</label><br />
+
+            <input
+              type="radio"
+              name="crust"
+              id="gluten-free"
+              value="Gluten-free"
+            />
+            <label for="gluten-free">Gluten-free</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Toppings (Choose as many as you want)</legend>
+
+          <p>
+            <input
+              type="checkbox"
+              name="toppings[]"
+              id="red-sauce"
+              value="Red sauce"
+              checked
+            />
+            <label for="red-sauce">Red sauce</label><br />
+
+            <input
+              type="checkbox"
+              name="toppings[]"
+              id="white-sauce"
+              value="White sauce"
+            />
+            <label for="white-sauce">White sauce</label><br />
+
+            <input
+              type="checkbox"
+              name="toppings[]"
+              id="mozzarella"
+              value="Mozzarella Cheese"
+            />
+            <label for="mozzarella">Mozzarella Cheese</label><br />
+
+            <input
+              type="checkbox"
+              name="toppings[]"
+              id="pepperoni"
+              value="Pepperoni"
+            />
+            <label for="pepperoni">Pepperoni</label><br />
+
+            <input
+              type="checkbox"
+              name="toppings[]"
+              id="mushrooms"
+              value="Mushrooms"
+            />
+            <label for="mushrooms">Mushrooms</label><br />
+
+            <input
+              type="checkbox"
+              name="toppings[]"
+              id="peppers"
+              value="Peppers"
+            />
+            <label for="peppers">Peppers</label><br />
+
+            <input
+              type="checkbox"
+              name="toppings[]"
+              id="anchovies"
+              value="Anchovies"
+            />
+            <label for="anchovies">Anchovies</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Number</legend>
+
+          <p>
+            <label for="quantity">How many pizzas:</label>
+            <select name="quantity" id="quantity">
+              <option value="1" selected>1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+            </select>
+          </p>
+        </fieldset>
+      </fieldset>
+
+      <p>
+        <input type="submit" value="Bring me a pizza!" />
+        <input type="reset" value="Restablecer" />
+      </p>
+    </form>
+  </body>
+</html>
